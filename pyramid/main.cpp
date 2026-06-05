@@ -87,7 +87,9 @@ int main()
         0, 1, 4,
         2, 3, 4,
         0, 2, 4,
-        1, 3, 4
+        1, 3, 4,
+        0, 1, 3,
+        0, 3, 2
     };
 
     GLuint VAO, VBO, EBO;
@@ -163,7 +165,7 @@ int main()
 
         glDrawElements(
             GL_TRIANGLES,
-            12,
+            18,
             GL_UNSIGNED_INT,
             0);
 
